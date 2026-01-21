@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio 1</title>
+   <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+        }
+        header{
+            background-image: linear-gradient(to right,#2fab66,#063d13);
+            padding: 60px 10px;
+            color: white;    
+        }
+        header > p{
+            text-align: center;
+        }
+        h1{
+            
+            text-align: center;
+        }
+        #principal{
+            font-family: cursive;
+            padding-bottom: 10px;
+            margin: 5px;
+            height: 50px;
+            text-shadow: 2px 2px 0px rgb(0, 0, 0,0.466);
+        }
+        .secundaria{
+            padding-bottom: 20px;
+        }
+        .terciaria{
+            padding-bottom: 20px;
+        }
+        p{
+            padding-top: 10px;
+        }
+        a{
+            text-decoration: none;
+            color: white;
+            padding: 5px 10px;  
+        }
+        a:hover{
+            background-color: #37c758;
+        }
+        nav{
+            margin-top: 30px;
+            
+        }
+        @font-face {
+            font-family:'idroid.otf' ;
+            src: url(idroid.otf) format('opentype');
+            font-weight: normal;
+            font-style: normal;
+        }
+        h2{
+            font-family: 'idroid';
+            padding-top: 20px;
+            padding-bottom: 15px;
+            padding-left: 5px;
+        }
+        h3{
+            
+            font-family: 'idroid';
+            padding-left: 5px;
+            background-color: #2fab67ad;
+        }       
+        main{
+            box-shadow: 5px 5px 15px rgb(148, 148, 123);
+            border-radius: 20px;
+            width: 900px;
+            padding: 10px;
+            margin: auto;
+        
+        }
+        h4{
+             background-image: linear-gradient(to right,#063d13);
+            padding-top: 20px;
+            padding-bottom: 20px;
+            color: white; 
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Curiosidades de tecnologia</h1>
+        <p id="principal">Tudo aquilo que você sempre quis saber sobre o mundo Tech,em um único lugar.</p>
+
+        <nav>
+        <a href="#">Home</a>
+        <a href="#">Nóticias</a>
+        <a href="#">Curiosidades</a>
+        <a href="#">FaleConosco</a>
+        </nav>
+        
+    </header>
+    
+    <main>
+        <article>
+            <h2>História do mascote do Android</h2>
+            <p class="secundaria">Provavelmente você sabe que o sistema operacional Android, mantido pelo Google é um dos mais utilizados para dispositivos móveis em todo o mundo. Mas tavez você não saiba que o seu simpático mascote tem um nome e uma história muito curiosa? Pois acompanhe esse artigo para aprender muita coisa sobre esse robozinho.</p>
+
+            <h3>A primeira versão</h3>
+            <p>A primeira tentativa de criar um mascote surgiu em 2007 e veio de um desenvolvedor chamado Dan Morrill. Ele conta que abriu o Inkscape (software livre para vetorização de imagens) e criou sua própria versão de robô. O objetivo era apenas personificar o sistema apenas para a a sua equipe, não existia nenhuma solicitação da empresa para a criação de um mascote.</p>
+
+            <picture>
+                <source media="(min-width: 750px)" srcset="imagens/dan-droids.png">
+                <img src="imagens/dan-droids-pq.png" alt="Andoids">
+            </picture>
+            <p class="terciaria">Essa primeira versão bizarra até foi batizada em homenagem ao seu criador: seriam os Dandroids.</p>
+
+            <h3>Surgi um novo mascote</h3>
+            <p>A ideia de ter um mascote foi amadurecendo e a missão foi passada para uma profissional da área. A ilustradora Russa Irina Blok, também funcionária do Google, ficou com a missão de representar o pequeno robô de uma maneira mais agradável.</p>
+
+            <picture>
+                <source media="(min-width:750px )" srcset="imagens/irina-blok.jpg">
+                <img src="imagens/irina-blok-pq.jpg" alt="Irina">
+            </picture>
+            <p>A ideia principal da Irina era representar tudo graficamente com poucos traços e de forma mais chapada. O desenho também deveria gerar identificação rápida com quem o olha. Surgiu então o Bugdroid, o novo mascote do Android.</p>
+
+            <img class="ultima" src="imagens/bugdroid.png" alt="bugdroid">
+            <p>A principal inspiração para os traços do novo Bugdroid veio daqueles bonequinhos que ilustram portas de banheiro para indicar o gênero de cada porta. Conta a lenda que a artista estava criando em sua mesa no escritório do Google e olhou para o lado dos banheiros e a identificação foi imediata: simples, limpo, objetivo.</p>
+        </article>
+        <article>
+             <h4>Quer aprender mais?</h4>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae tempora iste ab in distinctio tempore temporibus fugit perspiciatis consequatur, doloremque ipsa vel cumque facere odio earum nobis dolor. Accusantium, ea!</p>
+        </article>
+    </main>
+    
+    <footer>
+        <p>Artigo criado pela Flarex Tec</p>
+    </footer>
+</body>
+</html>

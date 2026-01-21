@@ -1,0 +1,47 @@
+@charset "UTF-8";
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+:root {
+  --cor0:#2563EB;
+  --cor1:#60A5FA;
+  --cor2:#F9FAFB;
+  --cor3: #111827;
+}
+header{
+    background: #1E3A8A;
+    padding-bottom: 40px;
+    color: white;
+    text-align: center;
+    padding-top: 20px;
+}
+
+nav{
+    background-color: #1E3A8A;
+}
+nav > a{
+    background-color: #1E3A8A;
+    color: white;
+    text-decoration: none;
+    padding-left: 20px;
+}
+a:hover{
+    background-color: #60A5FA;
+}
+#secundaria{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+h2{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+main{
+    
+    border-radius: 20px ;
+    margin: auto;
+
+}
